@@ -9,8 +9,8 @@ export default function Footer() {
           <Link className="brand" to="/">
             <img
               className="footer-logo"
-              src="/images/verma-enterprises-logo.webp"
-              alt="Verma Enterprises — aquatic life"
+              src="/images/fishy-business-logo.png"
+              alt="Fishy Business — aquatic life"
             />
           </Link>
           <p>
@@ -36,7 +36,7 @@ export default function Footer() {
         </div>
         <div className="footer-col">
           <h4>Here to help</h4>
-          <a href="mailto:hello@vermaenterprises.example">
+          <a href="mailto:hello@fishybusiness.example">
             Get in touch <ArrowUpRight size={13} />
           </a>
           <a href="/#faq">FAQ</a>
@@ -52,7 +52,7 @@ export default function Footer() {
       </div>
       <div className="footer-bottom">
         <span>
-          © {new Date().getFullYear()} Verma Enterprises. Made for curious
+          © {new Date().getFullYear()} Fishy Business. Made for curious
           keepers.
         </span>
         <span>

@@ -14,8 +14,8 @@ export default function AdminLayout() {
       <aside className="admin-sidebar">
         <NavLink to="/admin" className="admin-brand">
           <img
-            src="/images/verma-enterprises-logo.webp"
-            alt="Verma Enterprises"
+            src="/images/fishy-business-logo.png"
+            alt="Fishy Business"
           />
           {/* <small>THE BACK OFFICE</small> */}
         </NavLink>
@@ -38,9 +38,9 @@ export default function AdminLayout() {
         </NavLink>
         <div className="sidebar-bottom">
           <span className="admin-user">
-            <span className="admin-user-avatar">V</span>
+            <span className="admin-user-avatar">F</span>
             <span>
-              <strong>Verma Admin</strong>
+              <strong>Fishy Business Admin</strong>
               <small>SHOP ADMIN</small>
             </span>
           </span>
@@ -67,7 +67,7 @@ export default function AdminLayout() {
             <span className="admin-live" /> YOUR SHOP IS LOOKING GOOD
           </span>
           <span>
-            VERMA ENTERPRISES <i>✳</i> ADMIN
+            FISHY BUSINESS <i>✳</i> ADMIN
           </span>
         </header>
         <Outlet />

@@ -86,13 +86,13 @@ export default function ManageEnquiries() {
               <p>{item.message}</p>
               <div className="enquiry-admin-actions">
                 <a
-                  href={`mailto:${item.email}?subject=${encodeURIComponent("Your Verma Enterprises enquiry")}`}
+                  href={`mailto:${item.email}?subject=${encodeURIComponent("Your Fishy Business enquiry")}`}
                 >
                   <Mail size={14} /> Reply by email <ArrowUpRight size={12} />
                 </a>
                 {item.phone && (
                   <a
-                    href={`https://wa.me/${item.phone.replace(/\D/g, "")}?text=${encodeURIComponent(`Hello ${item.name}, thanks for contacting Verma Enterprises.`)}`}
+                    href={`https://wa.me/${item.phone.replace(/\D/g, "")}?text=${encodeURIComponent(`Hello ${item.name}, thanks for contacting Fishy Business.`)}`}
                     target="_blank"
                     rel="noreferrer"
                   >

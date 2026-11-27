@@ -126,7 +126,7 @@ export default function ProductDetails() {
               }}
             />
             {/* <span className="detail-image-label">
-              VERMA ENTERPRISES · COLLECTED WITH CARE
+              FISHY BUSINESS · COLLECTED WITH CARE
             </span> */}
             <button
               className={`detail-wishlist ${saved ? "saved" : ""}`}

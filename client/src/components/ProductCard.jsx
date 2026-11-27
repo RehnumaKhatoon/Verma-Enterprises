@@ -5,7 +5,7 @@ import { ArrowUpRight, Heart, MessageCircle, ShoppingCart } from "lucide-react";
 import { useShop } from "./ShopState";
 import { formatINR } from "../utils/currency";
 import { normalizeProductCategory } from "../utils/productCategory";
-const fallbackImage = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700"><defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#09283b"/><stop offset="1" stop-color="#146276"/></linearGradient></defs><rect width="900" height="700" fill="url(#water)"/><circle cx="690" cy="170" r="9" fill="none" stroke="#9cece2" stroke-width="4"/><circle cx="730" cy="125" r="5" fill="none" stroke="#9cece2" stroke-width="3"/><path d="M85 610Q170 530 245 610T405 610T570 610T735 610T900 610V700H0Z" fill="#194d4b"/><path d="M410 350q130-125 270 0-140 125-270 0Zm-4 0-95-70 15 70-15 70Z" fill="#8de0d5"/><circle cx="620" cy="338" r="9" fill="#062634"/><text x="450" y="660" text-anchor="middle" fill="#d9f4ed" font-family="sans-serif" font-size="24" letter-spacing="5">VERMA AQUATICS</text></svg>')}`;
+const fallbackImage = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700"><defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#09283b"/><stop offset="1" stop-color="#146276"/></linearGradient></defs><rect width="900" height="700" fill="url(#water)"/><circle cx="690" cy="170" r="9" fill="none" stroke="#9cece2" stroke-width="4"/><circle cx="730" cy="125" r="5" fill="none" stroke="#9cece2" stroke-width="3"/><path d="M85 610Q170 530 245 610T405 610T570 610T735 610T900 610V700H0Z" fill="#194d4b"/><path d="M410 350q130-125 270 0-140 125-270 0Zm-4 0-95-70 15 70-15 70Z" fill="#8de0d5"/><circle cx="620" cy="338" r="9" fill="#062634"/><text x="450" y="660" text-anchor="middle" fill="#d9f4ed" font-family="sans-serif" font-size="24" letter-spacing="5">FISHY BUSINESS</text></svg>')}`;
 
 export const imageFor = (item) =>
   item?.images?.[0]?.url || item?.images?.[0] || item?.image || fallbackImage;
@@ -14,7 +14,7 @@ export const whatsappLink = (item) => {
   const priceLabel = item.isSamplePrice
     ? `sample price ${formatINR(item.price)}`
     : formatINR(item.price);
-  const text = `Hi Verma Enterprises! I'm interested in ${item.name} (${priceLabel}). Could you tell me more?`;
+  const text = `Hi Fishy Business! I'm interested in ${item.name} (${priceLabel}). Could you tell me more?`;
   return `https://wa.me/${num}?text=${encodeURIComponent(text)}`;
 };
 

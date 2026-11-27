@@ -65,7 +65,7 @@ export default function CartDrawer() {
               </small>
               <a
                 className="button button-aqua"
-                href={`https://wa.me/${(import.meta.env.VITE_WHATSAPP_NUMBER || "").replace(/\D/g, "")}?text=${encodeURIComponent(`Hi Verma Enterprises, I'd like to ask about my cart: ${cart.map((item) => `${item.quantity} × ${item.name}${item.isSamplePrice ? " (sample price)" : ""}`).join(", ")}. Estimated total ${formatINR(total)}${includesSamplePrices ? " (includes sample prices; please confirm pricing)" : ""}.`)}`}
+                href={`https://wa.me/${(import.meta.env.VITE_WHATSAPP_NUMBER || "").replace(/\D/g, "")}?text=${encodeURIComponent(`Hi Fishy Business, I'd like to ask about my cart: ${cart.map((item) => `${item.quantity} × ${item.name}${item.isSamplePrice ? " (sample price)" : ""}`).join(", ")}. Estimated total ${formatINR(total)}${includesSamplePrices ? " (includes sample prices; please confirm pricing)" : ""}.`)}`}
                 target="_blank"
                 rel="noreferrer"
               >

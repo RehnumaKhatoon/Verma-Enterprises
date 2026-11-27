@@ -58,7 +58,7 @@ const content = {
     image: "/images/aquarium-products.webp",
   },
   all: {
-    label: "THE VERMA COLLECTION",
+    label: "THE FISHY BUSINESS COLLECTION",
     title: (
       <>
         A world of
@@ -193,7 +193,7 @@ export default function FishCatalogue({ category = "fish" }) {
           <h1>{page.title}</h1>
           <p>{page.intro}</p>
           <span className="catalogue-count">
-            <page.icon size={16} /> CURATED WITH CARE BY VERMA ENTERPRISES
+            <page.icon size={16} /> CURATED WITH CARE BY FISHY BUSINESS
           </span>
         </div>
         <div className="catalogue-side-label">A LITTLE WORLD, WELL LOOKED AFTER</div>

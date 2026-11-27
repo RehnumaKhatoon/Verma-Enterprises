@@ -57,10 +57,10 @@ const questions = [
   ],
   [
     "How can I check product availability and prices?",
-    "Current availability and prices are shown on product cards and product detail pages. Prices are displayed in Indian Rupees; items marked as sample prices are editable examples and should be confirmed with Verma Enterprises.",
+    "Current availability and prices are shown on product cards and product detail pages. Prices are displayed in Indian Rupees; items marked as sample prices are editable examples and should be confirmed with Fishy Business.",
   ],
   [
-    "How can I contact Verma Enterprises for assistance?",
+    "How can I contact Fishy Business for assistance?",
     "Use the Contact Us button to reach the enquiry form, or choose Chat on WhatsApp to message our team. Include your question and, if relevant, details about your aquarium setup or the product you are considering.",
   ],
 ];
@@ -169,7 +169,7 @@ function WhatsAppCta({ children, className = "" }) {
     "",
   );
   const message = encodeURIComponent(
-    "Hello Verma Enterprises, I would love some help creating my aquarium.",
+    "Hello Fishy Business, I would love some help creating my aquarium.",
   );
   return (
     <a
@@ -305,7 +305,7 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
           >
-            <span /> VERMA ENTERPRISES <i /> AQUATIC LIFE, THOUGHTFULLY CURATED
+            <span /> FISHY BUSINESS <i /> AQUATIC LIFE, THOUGHTFULLY CURATED
           </motion.span>
           <motion.h1
             initial={{ opacity: 0, y: 18 }}
@@ -577,7 +577,7 @@ export default function Home() {
       {/* <section className="home-section product-edit-section">
           <div className="section-heading premium-heading">
             <div>
-              <span className="eyebrow">THE VERMA EDIT</span>
+              <span className="eyebrow">THE FISHY BUSINESS EDIT</span>
               <h2>
                 Best-loved <em>essentials.</em>
               </h2>
@@ -702,7 +702,7 @@ export default function Home() {
           <div>
             <span className="eyebrow">A GOOD HOME STARTS WITH GOOD CARE</span>
             <h2>
-              Why Verma <em>Enterprises?</em>
+              Why <em>Fishy Business?</em>
             </h2>
           </div>
           <p>
@@ -765,7 +765,7 @@ export default function Home() {
         </div>
         <div className="faq-shell">
           <header className="faq-heading">
-            <span className="eyebrow">VERMA ENTERPRISES · AQUARIUM CARE</span>
+            <span className="eyebrow">FISHY BUSINESS · AQUARIUM CARE</span>
             <h2>Frequently Asked Questions</h2>
             <p>
               Everything you need to know about aquatic pets, aquarium plants
@@ -922,7 +922,7 @@ export default function Home() {
           </WhatsAppCta>
           {/* <a
             className="contact-email"
-            href="mailto:hello@vermaenterprises.example"
+            href="mailto:hello@fishybusiness.example"
           >
             Or send us an email <ArrowUpRight size={14} />
           </a> */}

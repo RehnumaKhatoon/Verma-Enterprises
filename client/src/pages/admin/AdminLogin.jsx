@@ -37,10 +37,10 @@ export default function AdminLogin() {
           navigate("/");
         }}
       >
-        <ArrowLeft size={15} /> Back to Verma Enterprises
+        <ArrowLeft size={15} /> Back to Fishy Business
       </Link>
       <div className="login-card">
-        <img className="admin-login-logo" src="/images/verma-enterprises-logo.webp" alt="Verma Enterprises" />
+        <img className="admin-login-logo" src="/images/fishy-business-logo.png" alt="Fishy Business" />
         <span className="eyebrow">THE BACK OFFICE</span>
         <h1>
           Welcome <em>back.</em>
@@ -55,7 +55,7 @@ export default function AdminLogin() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="you@vermaenterprises.com"
+              placeholder="you@fishybusiness.com"
             />
           </label>
           <label>
@@ -77,7 +77,7 @@ export default function AdminLogin() {
           </button>
         </form>
         <span className="login-footnote">
-          VERMA ENTERPRISES · SECURE ADMIN SIGN IN
+          FISHY BUSINESS · SECURE ADMIN SIGN IN
         </span>
       </div>
     </main>

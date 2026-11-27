@@ -21,8 +21,8 @@ export default function Navbar() {
       <div className="nav-wrap">
         <Link className="brand brand-image" to="/" onClick={close}>
           <img
-            src="/images/verma-enterprises-logo.webp"
-            alt="Verma Enterprises — aquatic life"
+            src="/images/fishy-business-logo.png"
+            alt="Fishy Business — aquatic life"
           />
         </Link>
         <button

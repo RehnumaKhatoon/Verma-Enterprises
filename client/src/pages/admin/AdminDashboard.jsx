@@ -77,7 +77,7 @@ export default function AdminDashboard() {
             </span>
             <span className="stat-label">{x.title}</span>
             <strong>{x.value}</strong>
-            <span className="stat-foot">IN YOUR VERMA ENTERPRISES SHOP</span>
+            <span className="stat-foot">IN YOUR FISHY BUSINESS SHOP</span>
           </article>
         ))}
       </div>

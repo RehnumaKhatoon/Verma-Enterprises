@@ -1,4 +1,4 @@
-# Verma Enterprises
+# Fishy Business
 
 A responsive aquarium storefront and admin panel backed by an Express API and MongoDB. The customer shop reads product data from MongoDB; the included fallback cards are only used on the home page while the API is unreachable, and catalogue/admin pages always reflect the API.
 
